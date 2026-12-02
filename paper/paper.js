@@ -112,7 +112,7 @@
       <div class="exp">
         <div class="rv">
           <h3 class="lbl mono">/ Work</h3>
-          ${S.jobs.map((j) => `<div class="job"><div><strong>${e(j.r)}</strong><span>${e(j.o)} · ${e(j.when)}</span><p>${e(j.d)}</p></div><span class="mono tag">${e(j.tag)}</span></div>`).join('')}
+          ${S.jobs.map((j) => `<div class="job"><div><strong>${e(j.r)}</strong><span>${e(j.o)} · ${e(j.when)}</span><p>${e(j.d)}</p>${j.b ? `<ul class="jb">${j.b.map((x) => `<li>${e(x)}</li>`).join('')}</ul>` : ''}</div><span class="mono tag">${e(j.tag)}</span></div>`).join('')}
           ${S.freelance.map((f) => `<div class="job"><div><strong>${e(f.r)}</strong><span>${e(f.o)}</span></div><span class="mono tag">Freelance</span></div>`).join('')}
         </div>
         <div class="side">
@@ -152,7 +152,7 @@
       ${head('Deep dive', 'Script writing')}
       <article class="book rv">
         <a class="stack" href="${e(P(W.pdf))}" target="_blank" rel="noopener" aria-label="Open the ${e(W.k)} script">
-          ${W.pages.slice(1).reverse().map((p, i) => `<img class="p${3 - i}" src="${e(P(p))}" alt="" loading="lazy">`).join('')}
+          ${W.pages.slice(1).reverse().map((p, i) => `<img class="p${3 - i}" src="${e(P(p))}" alt="${e(W.k)} script, page ${W.pages.length - i}" loading="lazy">`).join('')}
           <img class="cv" src="${e(P(W.pages[0]))}" alt="${e(W.k)} title page" loading="lazy">
         </a>
         <div>
@@ -184,7 +184,7 @@
       </div>
     </div>
   </section>
-  <footer class="foot"><div class="wrap mono"><span>© ${new Date().getFullYear()} ${e(name)}</span><a href="../" class="acc" id="toAnim2">Animated mode ↗</a></div></footer>`;
+  <footer class="foot"><div class="wrap mono"><span>© ${new Date().getFullYear()} ${e(name)}</span><a href="/cv/" class="acc">CV ↗</a><a href="../" class="acc" id="toAnim2">Animated mode ↗</a></div></footer>`;
 
   const ticker = `<div class="ticker" aria-label="Skills and tools">${[[S.ticker, ''], [S.tools, ' rev']].map(([list, dir]) => `<div class="trk${dir}" style="--n:${list.length}">${[...list, ...list].map((t, i) => `<span${i >= list.length ? ' aria-hidden="true"' : ''}>${e(t)}</span><i aria-hidden="true">/</i>`).join('')}</div>`).join('')}</div>`;
   document.getElementById('paper').innerHTML = hero + about + ticker + skills + work + phil + exp + life + writing + player + contact;

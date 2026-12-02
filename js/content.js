@@ -32,17 +32,17 @@ window.SITE = {
     ["Cricket", "Played competitive cricket at division level"]
   ],
 
-  ticker: ["SEO", "Technical SEO", "AI search optimisation", "GEO", "AEO", "Google Ads", "PPC", "LinkedIn Ads", "Email marketing", "Marketing automation", "AI automation", "Lead generation", "Lead pipeline", "Content marketing", "Copywriting", "Brand strategy", "Promotional strategy", "Social media", "Video editing", "Motion design", "Web development", "Link building", "Keyword research", "Conversion tracking", "Product requirements", "Market research", "Script writing"],
-  tools: ["Webflow", "WordPress", "Semrush", "OpenSEO", "Google Search Console", "Google Ads", "HubSpot", "Zoho CRM", "Lusha", "Adobe Photoshop", "Adobe InDesign", "Adobe Premiere Pro", "Canva", "Remotion", "HyperFrames", "Firebase", "Aiven", "Vercel", "IONOS", "Hostinger", "GSAP", "HTML", "CSS", "JavaScript", "Claude", "MCP"],
+  ticker: ["SEO", "Technical SEO", "AI search optimisation", "GEO", "AEO", "Google Ads", "PPC", "LinkedIn Ads", "Email marketing", "Marketing automation", "AI automation", "Lead generation", "Lead pipeline", "Content marketing", "Copywriting", "Brand strategy", "Promotional strategy", "Social media", "Video editing", "Motion design", "Web development", "Link building", "Digital PR", "Keyword research", "Schema markup", "Core Web Vitals", "UI/UX", "Figma", "Conversion tracking", "Product requirements", "Market research", "Script writing"],
+  tools: ["Webflow", "WordPress", "Semrush", "OpenSEO", "Google Search Console", "Google Ads", "Google Analytics", "PageSpeed Insights", "Lighthouse", "HubSpot", "Zoho CRM", "Lusha", "Zapier", "Figma", "GitHub", "Adobe Photoshop", "Adobe InDesign", "Adobe Premiere Pro", "Canva", "Remotion", "HyperFrames", "Firebase", "Aiven", "Vercel", "IONOS", "Hostinger", "GSAP", "HTML", "CSS", "JavaScript", "Claude", "MCP"],
 
   skills: [
-    { t: "SEO & AI search", d: "Technical audits, keyword gap analysis, on page optimisation and getting cited in AI answers (GEO and AEO).", tags: ["Semrush", "OpenSEO", "Search Console", "Schema"] },
-    { t: "Paid media", d: "Google Ads and LinkedIn Ads campaigns, from keyword and intent mapping to ad copy, budgets and conversion tracking.", tags: ["Google Ads", "LinkedIn Ads", "Tracking"] },
-    { t: "AI automation", d: "AI agents and workflows that take repetitive work off the team: research, reporting, lead handling and content operations.", tags: ["AI agents", "Workflows", "Prompting", "MCP"] },
-    { t: "Copywriting", d: "Long form articles, newsletters, landing pages, ad copy and LinkedIn posts, written to rank, get cited by AI and convert.", tags: ["Blogs", "Newsletters", "Landing pages", "LinkedIn"] },
-    { t: "Design", d: "Brand consistent social posts, ads, print and presentation material.", tags: ["Adobe Photoshop", "Adobe InDesign", "Canva"] },
-    { t: "Motion & video", d: "Reels, brand films and product videos, mixing AI generated footage with code driven edits.", tags: ["Remotion", "HyperFrames", "Premiere", "AI video"] },
-    { t: "Web development", d: "Fast marketing sites and data driven web apps, from first design to launch, with the databases and hosting behind them.", tags: ["Webflow", "WordPress", "HTML/CSS/JS", "GSAP", "Firebase", "Aiven", "Vercel", "IONOS"] },
+    { t: "SEO & AI search", d: "Technical audits, Core Web Vitals, schema markup, on page optimisation, backlink outreach and getting cited in AI answers (GEO and AEO).", tags: ["OpenSEO", "Search Console", "PageSpeed Insights", "Lighthouse", "Schema", "Semrush"] },
+    { t: "Paid media", d: "Google Ads and LinkedIn Ads campaigns, from keyword research and bids to ad copy and budgets, judged on CPC, CTR and conversions.", tags: ["Google Ads", "Google Analytics", "LinkedIn Ads", "Tracking"] },
+    { t: "AI automation", d: "Internal tools and AI workflows that take repetitive work off the team, such as an n8n style pipeline that moves new leads into Zoho CRM and personalised email sequences.", tags: ["AI agents", "Zapier", "Lusha MCP", "Workflows", "MCP"] },
+    { t: "Copywriting", d: "Over 500 articles plus a glossary, newsletters, landing pages, ad copy and LinkedIn posts, written to rank, get cited by AI and convert.", tags: ["Blogs", "Glossary", "Newsletters", "Landing pages", "LinkedIn"] },
+    { t: "Design & UI/UX", d: "Website and product screens designed in Figma, plus brand consistent social posts, ads, print and presentation material.", tags: ["Figma", "UI/UX", "Adobe Photoshop", "Adobe InDesign", "Canva"] },
+    { t: "Motion & video", d: "Reels, brand films and product videos, mixing AI generated footage with code driven edits.", tags: ["Remotion", "HyperFrames", "Premiere Pro", "AI video"] },
+    { t: "Web development", d: "Fast marketing sites and data driven web apps, from the Figma design to launch, with the databases, daily data syncs and hosting behind them.", tags: ["Figma", "Webflow", "WordPress", "HTML/CSS/JS", "GSAP", "Firebase", "Vercel", "IONOS"] },
     { t: "Product & research", d: "Competitor analysis, product requirement documents and roadmaps that turn market gaps into features.", tags: ["PRDs", "Roadmaps", "Market research"] },
     { t: "CRM & lead generation", d: "Email marketing, lead sourcing, enrichment and nurturing that keep the sales pipeline moving.", tags: ["Email marketing", "Zoho CRM", "HubSpot", "Lusha"] }
   ],
@@ -51,10 +51,11 @@ window.SITE = {
     { k: "Annaizu", t: "Cited by Google's AI Overview", d: "For \"best sponsor licence compliance software UK\", Google's AI Overview lists Annaizu as its first source, and the site also ranks in the organic results underneath.", tags: ["AI search", "GEO / AEO"], img: "assets/img/work-annaizu-ai.jpg", url: "" },
     { k: "Annaizu", t: "2.6x more referring domains", d: "Grew referring domains from 34 to 89 in a year, with 234 new backlinks in a single month, and earned a link from the Home Office's own DBS directory (domain authority 69). Measured with an OpenSEO audit.", tags: ["OpenSEO", "Link building", "Digital PR"], img: "assets/img/work-annaizu-links.jpg", url: "" },
     { k: "Annaizu, copywriting", t: "500+ articles written", d: "The blog and newsletter behind Annaizu's search growth: more than 500 articles on sponsorship, immigration, DBS checks and workforce compliance, written for UK employers.", tags: ["Copywriting", "Blog", "Newsletter"], img: "assets/img/work-annaizu-blog.jpg", url: "https://www.annaizu.com/blog", cta: "Read the blog" },
-    { k: "Annaizu, built by me", t: "Annaizu website", d: "The marketing site for a UK workforce management and compliance platform, covering sponsorship compliance, immigration services, rota, onboarding and DBS checks.", tags: ["Web development", "Webflow", "SEO"], img: "assets/img/work-annaizu-site.jpg", url: "https://www.annaizu.com/", wide: true },
-    { k: "Annaizu, built by me", t: "UK sponsor licence checker", d: "A searchable mirror of the GOV.UK register of 127,310 licensed sponsors, built end to end by me. A scheduled job pulls the government data every day and refreshes the site automatically.", tags: ["Data pipeline", "Daily sync", "Web app"], img: "assets/img/work-sponsorlist.jpg", url: "https://uk-tier2sponsorlist.annaizu.com/" },
+    { k: "Annaizu, built by me", t: "Annaizu website", d: "The marketing site for a UK workforce management and compliance platform, covering sponsorship compliance, immigration services, rota, onboarding and DBS checks. Designed in Figma first, then built and optimised for search.", tags: ["Web development", "Figma", "Webflow", "SEO"], img: "assets/img/work-annaizu-site.jpg", url: "https://www.annaizu.com/", wide: true },
+    { k: "Annaizu, built by me", t: "UK sponsor licence checker", d: "A searchable mirror of the GOV.UK register of 127,310 licensed sponsors, built end to end by me. A scheduled job pulls the government data into a Firebase database every day and the site refreshes itself.", tags: ["Firebase", "Data pipeline", "Daily sync", "Web app"], img: "assets/img/work-sponsorlist.jpg", url: "https://uk-tier2sponsorlist.annaizu.com/" },
     { k: "Freelance, built by me", t: "Bharathi Associates", d: "Website for an industrial equipment supplier of pumps, blowers and diffusers for wastewater treatment projects.", tags: ["Web development", "Anime.js"], img: "assets/img/work-bharathi.jpg", url: "https://bharathi-associates.com/" },
     { k: "Freelance, built by me", t: "VeggiGo", d: "B2B ordering platform for a fresh produce supplier serving London restaurants and caterers: wholesale catalogue, online ordering, cart and account login, and next-day delivery slots.", tags: ["Web development", "E-commerce", "B2B"], img: "assets/img/work-veggigo.jpg", url: "https://veggigo.co.uk/", wide: true },
+    { k: "Freelance, designed by me", t: "VeggiGo website design in Figma", d: "The next VeggiGo site, designed page by page in Figma: a brand system, reusable components and 32 desktop layouts, from the home page to every product category. Logo blurred.", tags: ["Figma", "UI/UX", "Web design"], img: "assets/img/work-veggigo-figma.jpg", url: "" },
     { k: "Personal, built by me", t: "Baba Yaga Fitness", d: "A training web app with an exercise library of 873 movements, workout logging, programmes and progress tracking.", tags: ["Web app", "Fitness"], img: "assets/img/work-fitness.jpg", url: "https://palegreen-oyster-544450.hostingersite.com/", place: "life" }
   ],
 
@@ -79,7 +80,17 @@ window.SITE = {
   now: ["AI search", "Marketing automation", "Google Ads", "Remotion", "Strength training"],
 
   jobs: [
-    { r: "Marketing Manager", o: "Annaizu", when: "Jan 2026 – Present", d: "Lead SEO, AI search, paid media, email marketing and automation, running the lead pipeline end to end. Promoted from Marketing Executive (Jan 2025 – Dec 2025).", tag: "London" },
+    { r: "Marketing Manager", o: "Annaizu", when: "Jan 2026 – Present", d: "Lead SEO, AI search, paid media, email marketing and automation, running the lead pipeline end to end. Promoted from Marketing Executive (Jan 2025 – Dec 2025).", tag: "London", b: [
+      "Shaped every Annaizu service and product page around the questions buyers ask AI tools, so the platform is cited in Google AI Overviews and assistant answers (GEO and AEO).",
+      "On page optimisation across the site: titles, headings, internal links and copy written for search intent.",
+      "Technical SEO: Core Web Vitals and Lighthouse fixes from PageSpeed Insights, schema markup, HTTPS, DNS records and Search Console monitoring.",
+      "Raised domain strength through backlink outreach and PR articles featuring the founder.",
+      "Built an internal outreach tool, in the spirit of n8n, from an open source GitHub project. Lusha and Zapier MCP servers find and enrich new leads, push them into Zoho CRM and start personalised email sequences with no manual list work.",
+      "Wrote more than 500 articles, blogs and a compliance glossary.",
+      "Run Google Ads: keyword research, bid changes and CPC, CTR and conversion tracking in Google Analytics.",
+      "Designed the website in Figma before building it, and built the UK sponsor licence checker, which syncs the GOV.UK register into a Firebase database every day.",
+      "Social media designs, web content and product UI/UX, plus reels and product videos edited in Remotion, HyperFrames and Premiere Pro."
+    ] },
     { r: "Sales Associate", o: "Greene King", when: "Oct 2024 – Mar 2025", d: "Brand and promotional strategy, reels and content, offline marketing with banners and posters, offer pricing, events and guest communication.", tag: "London" },
     { r: "Marketing Executive", o: "Bharathi Associates", when: "Oct 2022 – Sep 2023", d: "Digital campaigns and growth marketing for an industrial equipment supplier, plus the company website.", tag: "India" },
     { r: "Marketing Associate", o: "Urban Company", when: "Mar 2022 – Aug 2022", d: "SEO copywriting, Google Ads and PPC support, and marketing creatives for a home services platform.", tag: "India" },
@@ -87,7 +98,7 @@ window.SITE = {
   ],
   freelance: [
     { r: "Web developer", o: "Bharathi Associates website" },
-    { r: "Reels & motion", o: "VeggiGo" }
+    { r: "Figma design & reels", o: "VeggiGo" }
   ],
   soft: ["Teamwork", "Leadership", "Public speaking & debate", "Stakeholder communication", "Research", "Fast iteration"],
   certs: ["Digital Marketing", "Google", "HubSpot", "LinkedIn", "Adobe InDesign"],

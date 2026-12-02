@@ -1,0 +1,29 @@
+# Manjunath (Raghav) Chandrashekar
+
+> London based marketing manager. SEO, AI search visibility (GEO and AEO), Google Ads, marketing automation, Figma web design, web development and video.
+
+- Site: https://manjunathchandrashekar.com/
+- CV (PDF): https://manjunathchandrashekar.com/assets/docs/Manjunath-Chandrashekar-CV.pdf
+- LinkedIn: https://www.linkedin.com/in/manjunath-chandrashekar78/
+- Email: manj6911@gmail.com
+
+## Experience
+- Marketing Manager, Annaizu (Jan 2026 to Present)
+- Sales Associate, Greene King (Oct 2024 to Mar 2025)
+- Marketing Executive, Bharathi Associates (Oct 2022 to Sep 2023)
+- Marketing Associate, Urban Company (Mar 2022 to Aug 2022)
+- Marketing Associate, IFI Techsolutions (Nov 2020 to Feb 2022)
+
+## Selected work
+- Cited by Google's AI Overview: For "best sponsor licence compliance software UK", Google's AI Overview lists Annaizu as its first source, and the site also ranks in the organic results underneath.
+- 2.6x more referring domains: Grew referring domains from 34 to 89 in a year, with 234 new backlinks in a single month, and earned a link from the Home Office's own DBS directory (domain authority 69). Measured with an OpenSEO audit.
+- 500+ articles written: The blog and newsletter behind Annaizu's search growth: more than 500 articles on sponsorship, immigration, DBS checks and workforce compliance, written for UK employers.
+- Annaizu website: The marketing site for a UK workforce management and compliance platform, covering sponsorship compliance, immigration services, rota, onboarding and DBS checks. Designed in Figma first, then built and optimised for search.
+- UK sponsor licence checker: A searchable mirror of the GOV.UK register of 127,310 licensed sponsors, built end to end by me. A scheduled job pulls the government data into a Firebase database every day and the site refreshes itself.
+- Bharathi Associates: Website for an industrial equipment supplier of pumps, blowers and diffusers for wastewater treatment projects.
+- VeggiGo: B2B ordering platform for a fresh produce supplier serving London restaurants and caterers: wholesale catalogue, online ordering, cart and account login, and next-day delivery slots.
+- VeggiGo website design in Figma: The next VeggiGo site, designed page by page in Figma: a brand system, reusable components and 32 desktop layouts, from the home page to every product category. Logo blurred.
+- Baba Yaga Fitness: A training web app with an exercise library of 873 movements, workout logging, programmes and progress tracking.
+
+## Skills
+SEO, Technical SEO, AI search optimisation, GEO, AEO, Google Ads, PPC, LinkedIn Ads, Email marketing, Marketing automation, AI automation, Lead generation, Lead pipeline, Content marketing, Copywriting, Brand strategy, Promotional strategy, Social media, Video editing, Motion design, Web development, Link building, Digital PR, Keyword research, Schema markup, Core Web Vitals, UI/UX, Figma, Conversion tracking, Product requirements, Market research, Script writing, Webflow, WordPress, Semrush, OpenSEO, Google Search Console, Google Analytics, PageSpeed Insights, Lighthouse, HubSpot, Zoho CRM, Lusha, Zapier, GitHub, Adobe Photoshop, Adobe InDesign, Adobe Premiere Pro, Canva, Remotion, HyperFrames, Firebase, Aiven, Vercel, IONOS, Hostinger, GSAP, HTML, CSS, JavaScript, Claude, MCP

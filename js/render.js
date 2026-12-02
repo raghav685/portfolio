@@ -148,7 +148,7 @@
       <div class="exp">
         <div>
           <h3 class="h3m mono">/ Work</h3>
-          ${S.jobs.map((j) => `<div class="job"><div><div class="mono when">${esc(j.when)}</div><div class="r">${esc(j.r)}</div><div class="o">${esc(j.o)}</div><p class="jd">${esc(j.d)}</p></div><span class="mono">${esc(j.tag)}</span></div>`).join('')}
+          ${S.jobs.map((j) => `<div class="job"><div><div class="mono when">${esc(j.when)}</div><div class="r">${esc(j.r)}</div><div class="o">${esc(j.o)}</div><p class="jd">${esc(j.d)}</p>${j.b ? `<ul class="jb">${j.b.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</div><span class="mono">${esc(j.tag)}</span></div>`).join('')}
         </div>
         <div class="side">
           <div><h3 class="h3m mono">/ Freelance</h3>${S.freelance.map((f) => `<div class="row"><span>${esc(f.o)}</span><span class="mono">${esc(f.r)}</span></div>`).join('')}</div>
@@ -167,7 +167,7 @@
       ${head('Script writing', 'Writing')}
       <article class="book">
         <a class="stack" href="${esc(W.pdf)}" target="_blank" rel="noopener" aria-label="Open the ${esc(W.k)} script PDF">
-          ${W.pages.slice(1).reverse().map((p, i) => `<img class="p${3 - i}" src="${esc(p)}" alt="">`).join('')}
+          ${W.pages.slice(1).reverse().map((p, i) => `<img class="p${3 - i}" src="${esc(p)}" alt="${esc(W.k)} script, page ${W.pages.length - i}" loading="lazy">`).join('')}
           <img class="cv" src="${esc(W.pages[0])}" alt="${esc(W.k)} title page">
         </a>
         <div>
@@ -231,6 +231,8 @@
       <div><dt>Built live by</dt><dd>a swarm of cursors</dd></div>
       <div><dt>Shot on location</dt><dd>${esc(S.origin)}</dd></div>
       <div><dt>Prefer it quiet?</dt><dd><a href="paper/" data-mode="paper" class="acc">Paper mode ↗</a></dd></div>
+      <div><dt>Read the CV</dt><dd><a href="cv/" class="acc">Manjunath Chandrashekar CV ↗</a></dd></div>
+      <div><dt>Sections</dt><dd class="foot-nav"><a href="/about/" data-nav="about">About</a> · <a href="/skills/" data-nav="skills">Skills</a> · <a href="/work/" data-nav="work">Work</a> · <a href="/reels/" data-nav="reels">Reels</a> · <a href="/experience/" data-nav="experience">Experience</a> · <a href="/writing/" data-nav="writing">Writing</a> · <a href="/life/" data-nav="life">Life</a> · <a href="/contact/" data-nav="contact">Contact</a></dd></div>
     </dl>
     <div class="wrap"><div class="copy mono"><span>© ${new Date().getFullYear()} ${esc(fullName)}</span><span>${esc(S.origin)}</span></div></div>
   </footer>`;
