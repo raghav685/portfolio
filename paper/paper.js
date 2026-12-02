@@ -32,7 +32,7 @@
           <a class="ico" href="mailto:${e(S.email)}" aria-label="Email">${I.mail}</a>
         </div>
       </div>
-      <figure class="hero-ph rv"><img src="../assets/img/me.jpg" alt="${e(S.preferred)} on the Thames at night, London"><figcaption class="mono">${e(S.preferred.toUpperCase())}_2026</figcaption></figure>
+      <figure class="hero-ph rv"><img src="../assets/img/me.webp" alt="${e(S.preferred)} on the Thames at night, London" fetchpriority="high"><figcaption class="mono">${e(S.preferred.toUpperCase())}_2026</figcaption></figure>
     </div>
     <a class="down mono" href="/paper/" data-go="about" aria-label="Scroll to About">↓</a>
   </section>`;
@@ -42,7 +42,7 @@
     <div class="wrap">
       ${head('Who am I')}
       <div class="about">
-        <figure class="ph rv"><img src="../assets/img/hero-poster.jpg" alt="${e(S.preferred)} walking along the Thames, from the EVERYTHING showreel" loading="lazy"></figure>
+        <figure class="ph rv"><img src="../assets/img/hero-poster.webp" alt="${e(S.preferred)} walking along the Thames, from the EVERYTHING showreel" loading="lazy"></figure>
         <div class="bio">${S.about.map(([k, t]) => `<p class="rv"><span class="k mono">${e(k)}</span>${e(t)}</p>`).join('')}</div>
       </div>
       <div class="cols3">
@@ -71,7 +71,7 @@
       ${head('Selected work', 'Search, content and websites — built and grown by me')}
       <div class="deck rv" data-deck tabindex="0" role="region" aria-roledescription="carousel" aria-label="Selected work">
         <div class="deck-stage">${works.map((w, i) => `
-          <article class="dk-card" data-i="${i}" role="group" aria-roledescription="slide" aria-label="${i + 1} of ${works.length}: ${e(w.t)}">
+          <div class="dk-card" data-i="${i}" role="group" aria-roledescription="slide" aria-label="${i + 1} of ${works.length}: ${e(w.t)}">
             ${w.url ? `<a class="dk-media"${ext(w.url)} tabindex="-1"><img src="${e(P(w.img))}" alt="${e(w.t)}" loading="lazy" draggable="false"></a>` : `<div class="dk-media"><img src="${e(P(w.img))}" alt="${e(w.t)}" loading="lazy" draggable="false"></div>`}
             <div class="dk-body">
               <div class="dk-meta mono"><span>PRJ_${String(i + 1).padStart(3, '0')} · ${e(w.k)}</span></div>
@@ -80,7 +80,7 @@
               ${tags(w.tags, 'sm')}
               ${w.url ? `<a class="dk-go mono"${ext(w.url)}>${e(w.cta || 'Visit site')} ${I.out}</a>` : '<span class="dk-go mono is-static">Case study</span>'}
             </div>
-          </article>`).join('')}
+          </div>`).join('')}
         </div>
         <div class="deck-ui mono">
           <button class="dk-btn" type="button" data-dir="-1" aria-label="Previous project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
@@ -127,9 +127,9 @@
   const tiles = [
     { img: L.poster, t: 'Deadlifts', s: 'Strength / Discipline', cls: 'w2' },
     { img: L.photos[0], t: 'Training', s: 'Gym / Mindset', cls: 'h2' },
-    { img: 'assets/img/reel-annaizu-poster.jpg', t: 'Keep the Licence', s: 'Reel / Annaizu', cls: 'h2', href: S.reels[0].src },
+    { img: 'assets/img/reel-annaizu-poster.webp', t: 'Keep the Licence', s: 'Reel / Annaizu', cls: 'h2', href: S.reels[0].src },
     { img: L.photos[1], t: 'Leg day', s: 'Strength / Routine' },
-    { img: 'assets/img/reel-veggigo-poster.jpg', t: "86'd", s: 'Reel / VeggiGo', href: S.reels[1].src },
+    { img: 'assets/img/reel-veggigo-poster.webp', t: "86'd", s: 'Reel / VeggiGo', href: S.reels[1].src },
     { img: W.pages[0], t: 'MAANAV', s: 'Script writing / Film', href: W.pdf, cls: 'w2 doc' },
     ...(fit ? [{ img: fit.img, t: fit.t, s: 'Personal project / Built by me', href: fit.url, cls: 'w2 paperpg' }] : [])
   ];

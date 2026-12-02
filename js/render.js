@@ -17,7 +17,7 @@
   <section id="home">
     <div class="hero">
       <figure class="hero-video" id="heroVideo" data-swarm-skip>
-        <video id="heroVid" autoplay muted loop playsinline preload="auto" poster="assets/img/hero-poster.jpg"></video>
+        <video id="heroVid" autoplay muted loop playsinline preload="auto" poster="assets/img/hero-poster.webp"></video>
         <button class="snd mono" id="heroSound" type="button" aria-pressed="false">Sound off</button>
         <span class="rec mono"><i></i>Showreel — EVERYTHING*</span>
       </figure>
@@ -43,7 +43,7 @@
       ${head('About', 'Who am I')}
       <div class="about">
         <div>
-          <figure class="media"><img src="assets/img/me.jpg" alt="${esc(S.preferred)} on the Thames at night, London"></figure>
+          <figure class="media"><img src="assets/img/me.webp" alt="${esc(S.preferred)} on the Thames at night, London"></figure>
           <div class="cap mono"><span>Fig. 01</span><span>${esc(S.origin)} — Southbank</span></div>
         </div>
         <div class="bio">${S.about.map(([k, t]) => `<p><span class="k">${esc(k)}</span>${esc(t)}</p>`).join('')}</div>
@@ -85,7 +85,7 @@
       <div class="deck" data-deck tabindex="0" role="region" aria-roledescription="carousel" aria-label="Selected works">
         <div class="deck-stage">
           ${works.map((w, i) => `
-          <article class="dk-card" data-i="${i}" role="group" aria-roledescription="slide" aria-label="${i + 1} of ${works.length}: ${esc(w.t)}">
+          <div class="dk-card" data-i="${i}" role="group" aria-roledescription="slide" aria-label="${i + 1} of ${works.length}: ${esc(w.t)}">
             ${w.url ? `<a class="dk-media"${ext(w.url)} tabindex="-1"><img src="${esc(w.img)}" alt="${esc(w.t)}" loading="lazy" draggable="false"></a>` : `<div class="dk-media"><img src="${esc(w.img)}" alt="${esc(w.t)}" loading="lazy" draggable="false"></div>`}
             <div class="dk-body">
               <div class="dk-meta mono"><span>${pad(i + 1)} / ${pad(works.length)} · ${esc(w.k)}</span></div>
@@ -94,7 +94,7 @@
               ${chips(w.tags)}
               ${w.url ? `<a class="dk-go mono"${ext(w.url)}>${esc(w.cta || 'Visit site')} <span aria-hidden="true">↗</span></a>` : '<span class="dk-go mono is-static">Case study</span>'}
             </div>
-          </article>`).join('')}
+          </div>`).join('')}
         </div>
         <div class="deck-ui mono">
           <button class="dk-btn" data-dir="-1" aria-label="Previous project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>

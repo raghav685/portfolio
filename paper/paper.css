@@ -1,5 +1,5 @@
 :root {
-  --bg: #f4f2ee; --fg: #141414; --mute: #5d5c58; --dim: #8b8a85; --line: rgba(20, 20, 20, .12); --acc: #e2560c;
+  --bg: #f4f2ee; --fg: #141414; --mute: #5d5c58; --dim: #6d6c68; --line: rgba(20, 20, 20, .12); --acc: #b8460a;
   --card: #ffffff; --knob: #141414;
   --gut: clamp(16px, 4vw, 56px);
   --display: 'Montserrat', system-ui, sans-serif; --np-display: 'Montserrat', system-ui, sans-serif; --np-weight: 900;

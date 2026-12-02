@@ -48,20 +48,20 @@ window.SITE = {
   ],
 
   works: [
-    { k: "Annaizu", t: "Cited by Google's AI Overview", d: "For \"best sponsor licence compliance software UK\", Google's AI Overview lists Annaizu as its first source, and the site also ranks in the organic results underneath.", tags: ["AI search", "GEO / AEO"], img: "assets/img/work-annaizu-ai.jpg", url: "" },
-    { k: "Annaizu", t: "2.6x more referring domains", d: "Grew referring domains from 34 to 89 in a year, with 234 new backlinks in a single month, and earned a link from the Home Office's own DBS directory (domain authority 69). Measured with an OpenSEO audit.", tags: ["OpenSEO", "Link building", "Digital PR"], img: "assets/img/work-annaizu-links.jpg", url: "" },
-    { k: "Annaizu, copywriting", t: "500+ articles written", d: "The blog and newsletter behind Annaizu's search growth: more than 500 articles on sponsorship, immigration, DBS checks and workforce compliance, written for UK employers.", tags: ["Copywriting", "Blog", "Newsletter"], img: "assets/img/work-annaizu-blog.jpg", url: "https://www.annaizu.com/blog", cta: "Read the blog" },
-    { k: "Annaizu, built by me", t: "Annaizu website", d: "The marketing site for a UK workforce management and compliance platform, covering sponsorship compliance, immigration services, rota, onboarding and DBS checks. Designed in Figma first, then built and optimised for search.", tags: ["Web development", "Figma", "Webflow", "SEO"], img: "assets/img/work-annaizu-site.jpg", url: "https://www.annaizu.com/", wide: true },
-    { k: "Annaizu, built by me", t: "UK sponsor licence checker", d: "A searchable mirror of the GOV.UK register of 127,310 licensed sponsors, built end to end by me. A scheduled job pulls the government data into a Firebase database every day and the site refreshes itself.", tags: ["Firebase", "Data pipeline", "Daily sync", "Web app"], img: "assets/img/work-sponsorlist.jpg", url: "https://uk-tier2sponsorlist.annaizu.com/" },
-    { k: "Freelance, built by me", t: "Bharathi Associates", d: "Website for an industrial equipment supplier of pumps, blowers and diffusers for wastewater treatment projects.", tags: ["Web development", "Anime.js"], img: "assets/img/work-bharathi.jpg", url: "https://bharathi-associates.com/" },
-    { k: "Freelance, built by me", t: "VeggiGo", d: "B2B ordering platform for a fresh produce supplier serving London restaurants and caterers: wholesale catalogue, online ordering, cart and account login, and next-day delivery slots.", tags: ["Web development", "E-commerce", "B2B"], img: "assets/img/work-veggigo.jpg", url: "https://veggigo.co.uk/", wide: true },
-    { k: "Freelance, designed by me", t: "VeggiGo website design in Figma", d: "The next VeggiGo site, designed page by page in Figma: a brand system, reusable components and 32 desktop layouts, from the home page to every product category. Logo blurred.", tags: ["Figma", "UI/UX", "Web design"], img: "assets/img/work-veggigo-figma.jpg", url: "" },
-    { k: "Personal, built by me", t: "Baba Yaga Fitness", d: "A training web app with an exercise library of 873 movements, workout logging, programmes and progress tracking.", tags: ["Web app", "Fitness"], img: "assets/img/work-fitness.jpg", url: "https://palegreen-oyster-544450.hostingersite.com/", place: "life" }
+    { k: "Annaizu", t: "Cited by Google's AI Overview", d: "For \"best sponsor licence compliance software UK\", Google's AI Overview lists Annaizu as its first source, and the site also ranks in the organic results underneath.", tags: ["AI search", "GEO / AEO"], img: "assets/img/work-annaizu-ai.webp", url: "" },
+    { k: "Annaizu", t: "2.6x more referring domains", d: "Grew referring domains from 34 to 89 in a year, with 234 new backlinks in a single month, and earned a link from the Home Office's own DBS directory (domain authority 69). Measured with an OpenSEO audit.", tags: ["OpenSEO", "Link building", "Digital PR"], img: "assets/img/work-annaizu-links.webp", url: "" },
+    { k: "Annaizu, copywriting", t: "500+ articles written", d: "The blog and newsletter behind Annaizu's search growth: more than 500 articles on sponsorship, immigration, DBS checks and workforce compliance, written for UK employers.", tags: ["Copywriting", "Blog", "Newsletter"], img: "assets/img/work-annaizu-blog.webp", url: "https://www.annaizu.com/blog", cta: "Read the blog" },
+    { k: "Annaizu, built by me", t: "Annaizu website", d: "The marketing site for a UK workforce management and compliance platform, covering sponsorship compliance, immigration services, rota, onboarding and DBS checks. Designed in Figma first, then built and optimised for search.", tags: ["Web development", "Figma", "Webflow", "SEO"], img: "assets/img/work-annaizu-site.webp", url: "https://www.annaizu.com/", wide: true },
+    { k: "Annaizu, built by me", t: "UK sponsor licence checker", d: "A searchable mirror of the GOV.UK register of 127,310 licensed sponsors, built end to end by me. A scheduled job pulls the government data into a Firebase database every day and the site refreshes itself.", tags: ["Firebase", "Data pipeline", "Daily sync", "Web app"], img: "assets/img/work-sponsorlist.webp", url: "https://uk-tier2sponsorlist.annaizu.com/" },
+    { k: "Freelance, built by me", t: "Bharathi Associates", d: "Website for an industrial equipment supplier of pumps, blowers and diffusers for wastewater treatment projects.", tags: ["Web development", "Anime.js"], img: "assets/img/work-bharathi.webp", url: "https://bharathi-associates.com/" },
+    { k: "Freelance, built by me", t: "VeggiGo", d: "B2B ordering platform for a fresh produce supplier serving London restaurants and caterers: wholesale catalogue, online ordering, cart and account login, and next-day delivery slots.", tags: ["Web development", "E-commerce", "B2B"], img: "assets/img/work-veggigo.webp", url: "https://veggigo.co.uk/", wide: true },
+    { k: "Freelance, designed by me", t: "VeggiGo website design in Figma", d: "The next VeggiGo site, designed page by page in Figma: a brand system, reusable components and 32 desktop layouts, from the home page to every product category. Logo blurred.", tags: ["Figma", "UI/UX", "Web design"], img: "assets/img/work-veggigo-figma.webp", url: "" },
+    { k: "Personal, built by me", t: "Baba Yaga Fitness", d: "A training web app with an exercise library of 873 movements, workout logging, programmes and progress tracking.", tags: ["Web app", "Fitness"], img: "assets/img/work-fitness.webp", url: "https://palegreen-oyster-544450.hostingersite.com/", place: "life" }
   ],
 
   reels: [
-    { k: "Annaizu", t: "Keep the Licence", d: "A video game style reel that turns a surprise Home Office audit into a mission the HR team wins.", src: "assets/video/reel-annaizu.mp4", poster: "assets/img/reel-annaizu-poster.jpg" },
-    { k: "VeggiGo, freelance", t: "86'd", d: "A kitchen ticket story for a friend's fresh produce supplier launching across central London.", src: "assets/video/reel-veggigo.mp4", poster: "assets/img/reel-veggigo-poster.jpg" }
+    { k: "Annaizu", t: "Keep the Licence", d: "A video game style reel that turns a surprise Home Office audit into a mission the HR team wins.", src: "assets/video/reel-annaizu.mp4", poster: "assets/img/reel-annaizu-poster.webp" },
+    { k: "VeggiGo, freelance", t: "86'd", d: "A kitchen ticket story for a friend's fresh produce supplier launching across central London.", src: "assets/video/reel-veggigo.mp4", poster: "assets/img/reel-veggigo-poster.webp" }
   ],
 
   reelsNote: "Each reel starts from a reference edit: its cut timing, transitions and pacing, rebuilt shot for shot around the brand's own story. Brand logos are blurred on this page.",
@@ -72,7 +72,7 @@ window.SITE = {
     d: "A shot by shot shooting script covering camera angles, sound design, cuts and dialogue for a short film about finding humanity in a crowd that has lost it.",
     tags: ["Script writing", "Short film", "Direction"],
     pdf: "assets/docs/MAANAV-shooting-script.pdf",
-    pages: ["assets/img/maanav-p1.jpg", "assets/img/maanav-p2.jpg", "assets/img/maanav-p3.jpg", "assets/img/maanav-p4.jpg"]
+    pages: ["assets/img/maanav-p1.webp", "assets/img/maanav-p2.webp", "assets/img/maanav-p3.webp", "assets/img/maanav-p4.webp"]
   },
 
   quote: ["See the opening,", "back the idea,", "build it anyway."],
@@ -106,8 +106,8 @@ window.SITE = {
   life: {
     title: "Lift heavy /",
     text: "Training keeps me disciplined, and the gym is where I clear my head. It is also why I built Baba Yaga Fitness, my own training app.",
-    clip: "assets/video/gym-deadlift.mp4", poster: "assets/img/gym-deadlift-poster.jpg",
-    photos: ["assets/img/gym-kettlebell.jpg", "assets/img/gym-legpress.jpg"]
+    clip: "assets/video/gym-deadlift.mp4", poster: "assets/img/gym-deadlift-poster.webp",
+    photos: ["assets/img/gym-kettlebell.webp", "assets/img/gym-legpress.webp"]
   },
   hobbies: ["Strength training", "Cricket", "Debating", "Script writing", "Film editing", "Web design"]
 };

@@ -325,3 +325,4 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible { outline: 2px s
 .credits .foot-nav { font-size: 15px; line-height: 1.9 }
 .credits .foot-nav a { color: var(--fg); text-decoration: none; border-bottom: 1px solid var(--line) }
 .credits .foot-nav a:hover { color: var(--acc); border-color: var(--acc) }
+.credits p a { text-decoration: underline; text-underline-offset: 3px }

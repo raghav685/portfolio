@@ -30,7 +30,7 @@
   const vid = $('#heroVid');
   // portrait screens get a portrait cut (full 16:9 frame over a blurred fill) so the film's words never get cropped
   const portrait = innerHeight > innerWidth * 1.05;
-  if (portrait) vid.poster = 'assets/img/hero-poster-mobile.jpg';
+  if (portrait) vid.poster = 'assets/img/hero-poster-mobile.webp';
   vid.src = portrait ? 'assets/video/hero-mobile.mp4' : innerWidth < 900 ? 'assets/video/hero-720.mp4' : 'assets/video/hero-1080.mp4';
   vid.muted = true;
   vid.play().catch(() => {});
@@ -89,7 +89,7 @@
     // The swarm scans the DOM while the loader covers the screen.
     swarmReady = track(new Promise((resolve) => {
       const s = document.createElement('script');
-      s.src = 'js/swarm-rebuild.js?v=33';
+      s.src = 'js/swarm-rebuild.js?v=34';
       s.onerror = () => resolve(false);
       s.onload = () => {
         const t0 = performance.now();
