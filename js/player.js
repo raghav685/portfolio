@@ -62,8 +62,8 @@
     s.async = true;
     document.body.appendChild(s);
   };
-  // load Spotify only when the card gets close to the viewport
-  new IntersectionObserver((es, o) => { if (es.some((e) => e.isIntersecting)) { boot(); o.disconnect(); } }, { rootMargin: '400px' }).observe(root);
+  // load Spotify (and its cookies) only when a visitor shows intent: pointing at, focusing or touching the card
+  ['pointerenter', 'focusin', 'touchstart'].forEach((t) => root.addEventListener(t, boot, { once: true, passive: true }));
 
   root.addEventListener('click', (e) => {
     const b = e.target.closest('.np-b');
