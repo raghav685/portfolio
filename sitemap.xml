@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://manjunathchandrashekar.com/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>1.0</priority>
+  <url><loc>https://manjunathchandrashekar.com/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>1.0</priority>
     <image:image><image:loc>https://manjunathchandrashekar.com/assets/img/og.jpg</image:loc><image:title>Manjunath Chandrashekar, marketing manager in London</image:title></image:image>
     <image:image><image:loc>https://manjunathchandrashekar.com/assets/img/me.jpg</image:loc><image:title>Manjunath (Raghav) Chandrashekar</image:title></image:image>
     <image:image><image:loc>https://manjunathchandrashekar.com/assets/img/work-annaizu-ai.webp</image:loc><image:title>Cited by Google&#x27;s AI Overview</image:title></image:image>
@@ -13,6 +13,6 @@
     <image:image><image:loc>https://manjunathchandrashekar.com/assets/img/work-veggigo-figma.webp</image:loc><image:title>VeggiGo website design in Figma</image:title></image:image>
     <image:image><image:loc>https://manjunathchandrashekar.com/assets/img/work-fitness.webp</image:loc><image:title>Baba Yaga Fitness</image:title></image:image>
   </url>
-  <url><loc>https://manjunathchandrashekar.com/paper/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://manjunathchandrashekar.com/cv/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://manjunathchandrashekar.com/paper/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://manjunathchandrashekar.com/cv/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
