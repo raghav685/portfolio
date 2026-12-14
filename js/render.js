@@ -119,6 +119,7 @@
           <div class="pj-meta mono"><span>${pad(i + 1)} — ${esc(r.k)}</span><span>9:16</span></div>
           <h3>${esc(r.t)}</h3>
           <p>${esc(r.d)}</p>
+          <a class="mono" href="/video/${esc(r.slug)}/">Watch page →</a>
         </article>`).join('')}
         <div class="reels-note">
           <h3 class="h3m mono">/ How they are made</h3>

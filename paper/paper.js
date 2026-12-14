@@ -127,9 +127,9 @@
   const tiles = [
     { img: L.poster, t: 'Deadlifts', s: 'Strength / Discipline', cls: 'w2' },
     { img: L.photos[0], t: 'Training', s: 'Gym / Mindset', cls: 'h2' },
-    { img: 'assets/img/reel-annaizu-poster.webp', t: 'Keep the Licence', s: 'Reel / Annaizu', cls: 'h2', href: S.reels[0].src },
+    { img: 'assets/img/reel-annaizu-poster.webp', t: 'Keep the Licence', s: 'Reel / Annaizu', cls: 'h2', href: 'video/' + S.reels[0].slug + '/' },
     { img: L.photos[1], t: 'Leg day', s: 'Strength / Routine' },
-    { img: 'assets/img/reel-veggigo-poster.webp', t: "86'd", s: 'Reel / VeggiGo', href: S.reels[1].src },
+    { img: 'assets/img/reel-veggigo-poster.webp', t: "86'd", s: 'Reel / VeggiGo', href: 'video/' + S.reels[1].slug + '/' },
     { img: W.pages[0], t: 'MAANAV', s: 'Script writing / Film', href: W.pdf, cls: 'w2 doc' },
     ...(fit ? [{ img: fit.img, t: fit.t, s: 'Personal project / Built by me', href: fit.url, cls: 'w2 paperpg' }] : [])
   ];

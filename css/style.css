@@ -202,6 +202,8 @@ html.hero-clean .hero-shade, html.hero-clean #heroVideo .rec, html.hero-clean #h
 .reel-v .snd[aria-pressed="true"] { border-color: var(--acc); color: var(--acc) }
 .reel h3 { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: clamp(30px, 3vw, 44px); line-height: .95 }
 .reel p { color: var(--mute) }
+.reel > a { display: inline-block; margin-top: 10px; color: var(--fg); text-decoration: underline; text-underline-offset: 4px }
+.reel > a:hover { color: var(--acc) }
 
 /* writing */
 .book { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(32px, 6vw, 96px); align-items: center }

@@ -60,8 +60,8 @@ window.SITE = {
   ],
 
   reels: [
-    { k: "Annaizu", t: "Keep the Licence", d: "A video game style reel that turns a surprise Home Office audit into a mission the HR team wins.", src: "assets/video/reel-annaizu.mp4", poster: "assets/img/reel-annaizu-poster.webp" },
-    { k: "VeggiGo, freelance", t: "86'd", d: "A kitchen ticket story for a friend's fresh produce supplier launching across central London.", src: "assets/video/reel-veggigo.mp4", poster: "assets/img/reel-veggigo-poster.webp" }
+    { k: "Annaizu", slug: "keep-the-licence", dur: "PT22S", t: "Keep the Licence", d: "A video game style reel that turns a surprise Home Office audit into a mission the HR team wins.", src: "assets/video/reel-annaizu.mp4", poster: "assets/img/reel-annaizu-poster.webp" },
+    { k: "VeggiGo, freelance", slug: "86d", dur: "PT21S", t: "86'd", d: "A kitchen ticket story for a friend's fresh produce supplier launching across central London.", src: "assets/video/reel-veggigo.mp4", poster: "assets/img/reel-veggigo-poster.webp" }
   ],
 
   reelsNote: "Each reel starts from a reference edit: its cut timing, transitions and pacing, rebuilt shot for shot around the brand's own story. Brand logos are blurred on this page.",
