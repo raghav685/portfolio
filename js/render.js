@@ -1,6 +1,7 @@
 /* Renders window.SITE into the animated page. Runs before the swarm snapshots the DOM. */
 (() => {
   const S = window.SITE;
+  const ss = (p, pre = '') => /(work-[a-z-]+|gym-(kettlebell|legpress))\.webp$/.test(p) ? ` srcset="${pre}${p.replace(/\.webp$/, '-800.webp')} 800w, ${pre}${p} ${/gym-/.test(p) ? 900 : 1200}w" sizes="(max-width: 760px) 92vw, 50vw"` : '';
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const pad = (n) => String(n).padStart(2, '0');
   const chips = (a, hot) => `<div class="chips${hot ? ' hot' : ''}">${a.map((x) => `<span>${esc(x)}</span>`).join('')}</div>`;
@@ -86,7 +87,7 @@
         <div class="deck-stage">
           ${works.map((w, i) => `
           <div class="dk-card" data-i="${i}" role="group" aria-roledescription="slide" aria-label="${i + 1} of ${works.length}: ${esc(w.t)}">
-            ${w.url ? `<a class="dk-media"${ext(w.url)} tabindex="-1"><img src="${esc(w.img)}" alt="${esc(w.t)}" loading="lazy" draggable="false"></a>` : `<div class="dk-media"><img src="${esc(w.img)}" alt="${esc(w.t)}" loading="lazy" draggable="false"></div>`}
+            ${w.url ? `<a class="dk-media"${ext(w.url)} tabindex="-1"><img src="${esc(w.img)}"${ss(w.img)} alt="${esc(w.t)}" loading="lazy" draggable="false"></a>` : `<div class="dk-media"><img src="${esc(w.img)}"${ss(w.img)} alt="${esc(w.t)}" loading="lazy" draggable="false"></div>`}
             <div class="dk-body">
               <div class="dk-meta mono"><span>${pad(i + 1)} / ${pad(works.length)} · ${esc(w.k)}</span></div>
               <h3>${esc(w.t)}</h3>
@@ -195,8 +196,8 @@
             <h3 class="big">${esc(L.title)}</h3>
             <p>${esc(L.text)}</p>
           </div>
-          <div class="life-ph">${L.photos.map((p) => `<figure class="media"><img src="${esc(p)}" alt="Training at the gym"></figure>`).join('')}</div>
-          ${fit ? `<a class="fit"${ext(fit.url)}><img src="${esc(fit.img)}" alt="${esc(fit.t)} screenshot"><span class="fit-c"><span class="mono">${esc(fit.k)}</span><strong>${esc(fit.t)}</strong><span>${esc(fit.d)}</span><span class="mono acc">Visit site ↗</span></span></a>` : ''}
+          <div class="life-ph">${L.photos.map((p) => `<figure class="media"><img src="${esc(p)}"${ss(p)} alt="Training at the gym"></figure>`).join('')}</div>
+          ${fit ? `<a class="fit"${ext(fit.url)}><img src="${esc(fit.img)}"${ss(fit.img)} alt="${esc(fit.t)} screenshot"><span class="fit-c"><span class="mono">${esc(fit.k)}</span><strong>${esc(fit.t)}</strong><span>${esc(fit.d)}</span><span class="mono acc">Visit site ↗</span></span></a>` : ''}
         </div>
       </div>
     </div>

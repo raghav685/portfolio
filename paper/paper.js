@@ -1,6 +1,7 @@
 /* Paper mode: a quiet, readable render of window.SITE. */
 (() => {
   const S = window.SITE;
+  const ss = (p, pre = '') => /(work-[a-z-]+|gym-(kettlebell|legpress))\.webp$/.test(p) ? ` srcset="${pre}${p.replace(/\.webp$/, '-800.webp')} 800w, ${pre}${p} ${/gym-/.test(p) ? 900 : 1200}w" sizes="(max-width: 760px) 92vw, 50vw"` : '';
   const e = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const P = (u) => (/^https?:/.test(u) ? u : '../' + u);
   const pad = (n) => String(n).padStart(2, '0');
@@ -72,7 +73,7 @@
       <div class="deck rv" data-deck tabindex="0" role="region" aria-roledescription="carousel" aria-label="Selected work">
         <div class="deck-stage">${works.map((w, i) => `
           <div class="dk-card" data-i="${i}" role="group" aria-roledescription="slide" aria-label="${i + 1} of ${works.length}: ${e(w.t)}">
-            ${w.url ? `<a class="dk-media"${ext(w.url)} tabindex="-1"><img src="${e(P(w.img))}" alt="${e(w.t)}" loading="lazy" draggable="false"></a>` : `<div class="dk-media"><img src="${e(P(w.img))}" alt="${e(w.t)}" loading="lazy" draggable="false"></div>`}
+            ${w.url ? `<a class="dk-media"${ext(w.url)} tabindex="-1"><img src="${e(P(w.img))}"${ss(w.img, '../')} alt="${e(w.t)}" loading="lazy" draggable="false"></a>` : `<div class="dk-media"><img src="${e(P(w.img))}"${ss(w.img, '../')} alt="${e(w.t)}" loading="lazy" draggable="false"></div>`}
             <div class="dk-body">
               <div class="dk-meta mono"><span>PRJ_${String(i + 1).padStart(3, '0')} · ${e(w.k)}</span></div>
               <h3>${e(w.t)}</h3>
@@ -139,7 +140,7 @@
       <header class="sh center rv"><div><h2>My life <span class="sl">/</span></h2><p class="mono sub">Training, film and stories</p></div></header>
       <div class="grid">${tiles.map((t) => `
         <${t.href ? `a href="${e(P(t.href))}" target="_blank" rel="noopener"` : 'figure'} class="tile rv ${t.cls || ''}">
-          <img src="${e(P(t.img))}" alt="${e(t.t)}" loading="lazy">
+          <img src="${e(P(t.img))}"${ss(t.img, '../')} alt="${e(t.t)}" loading="lazy">
           <span class="cap"><strong>${e(t.t)}</strong><span class="mono">${e(t.s)}</span></span>
         </${t.href ? 'a' : 'figure'}>`).join('')}
       </div>
