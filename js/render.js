@@ -38,7 +38,7 @@
 
   const about = `
   <section id="about" class="scene">
-    <div class="ghost" aria-hidden="true">RAG</div>
+    <div class="ghost" aria-hidden="true" data-t="RAG"></div>
     <div class="wrap">
       ${head('About', 'Who am I')}
       <div class="about">
@@ -68,7 +68,7 @@
 
   const skills = `
   <section id="skills" class="scene">
-    <div class="ghost" aria-hidden="true">DO</div>
+    <div class="ghost" aria-hidden="true" data-t="DO"></div>
     <div class="wrap">
       ${head('What I do', 'Skills')}
       <div class="sk-grid">
@@ -79,7 +79,7 @@
 
   const work = `
   <section id="work" class="scene">
-    <div class="ghost" aria-hidden="true">WORK</div>
+    <div class="ghost" aria-hidden="true" data-t="WORK"></div>
     <div class="wrap">
       ${head('Selected works', 'Work')}
       <div class="deck" data-deck tabindex="0" role="region" aria-roledescription="carousel" aria-label="Selected works">
@@ -109,7 +109,7 @@
 
   const reels = `
   <section id="reels" class="scene">
-    <div class="ghost" aria-hidden="true">REEL</div>
+    <div class="ghost" aria-hidden="true" data-t="REEL"></div>
     <div class="wrap">
       ${head('Motion work', 'Reels')}
       <div class="reels">
@@ -132,7 +132,7 @@
 
   const phil = `
   <section id="philosophy" class="scene">
-    <div class="ghost light" aria-hidden="true">BOLD</div>
+    <div class="ghost light" aria-hidden="true" data-t="BOLD"></div>
     <div class="wrap">
       <div class="s-head" style="margin-bottom:28px"><span class="mono"><b>Scene ${pad(++scene)}</b> — Today and tomorrow</span></div>
       <h2 class="quote">${S.quote.map((q, i) => `<span class="${i === 1 ? 'q2' : ''}">${esc(q)}</span>`).join(' ')}</h2>
@@ -143,7 +143,7 @@
 
   const exp = `
   <section id="experience" class="scene">
-    <div class="ghost" aria-hidden="true">TRY</div>
+    <div class="ghost" aria-hidden="true" data-t="TRY"></div>
     <div class="wrap">
       ${head('Track record', 'Experience')}
       <div class="exp">
@@ -163,7 +163,7 @@
   const W = S.writing;
   const writing = `
   <section id="writing" class="scene">
-    <div class="ghost" aria-hidden="true">PDF</div>
+    <div class="ghost" aria-hidden="true" data-t="PDF"></div>
     <div class="wrap">
       ${head('Script writing', 'Writing')}
       <article class="book">
@@ -185,7 +185,7 @@
   const L = S.life;
   const life = `
   <section id="life" class="scene">
-    <div class="ghost" aria-hidden="true">LIFT</div>
+    <div class="ghost" aria-hidden="true" data-t="LIFT"></div>
     <div class="wrap">
       ${head('Discipline, outside of work', 'My life')}
       <div class="life">
@@ -209,7 +209,7 @@
 
   const contact = `
   <section id="contact" class="scene">
-    <div class="ghost" aria-hidden="true">HI</div>
+    <div class="ghost" aria-hidden="true" data-t="HI"></div>
     <div class="wrap">
       ${head('Open to new opportunities', "Let's connect")}
       <a class="big-mail" href="mailto:${esc(S.email)}">${esc(S.email)}</a>

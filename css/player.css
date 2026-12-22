@@ -23,7 +23,7 @@
 .np-play { width: 56px; height: 56px; background: var(--fg); color: var(--bg); border-color: var(--fg) }
 .np-play:hover { background: var(--acc); border-color: var(--acc); color: #000 }
 .np-play svg { width: 22px; height: 22px }
-.np-note { margin-left: auto; color: var(--dim, var(--mute)); font-family: var(--mono); font-size: 10px; letter-spacing: .16em; text-transform: uppercase }
+.np-note { margin-left: auto; color: var(--dim, var(--mute)); font-family: var(--mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase }
 .np-embed { position: absolute; width: 1px; height: 1px; overflow: hidden; opacity: 0; pointer-events: none; left: 0; bottom: 0 }
 .np.is-playing .np-art { animation: np-pulse 2.4s ease-in-out infinite }
 @keyframes np-pulse { 50% { filter: brightness(1.08) } }

@@ -54,7 +54,7 @@ button { font: inherit }
 .lbl { color: var(--dim); font-weight: 400; margin-bottom: 18px }
 .tags { display: flex; flex-wrap: wrap; gap: 8px }
 .tags span { font: 500 11px/1 var(--mono); letter-spacing: .04em; padding: 8px 11px; border: 1px solid var(--line); background: rgba(255, 255, 255, .55) }
-.tags.sm span { font-size: 9.5px; padding: 5px 7px; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); background: transparent }
+.tags.sm span { font-size: 11px; padding: 5px 7px; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); background: transparent }
 .tags.pill span { border-radius: 999px; padding: 8px 14px; background: #fff }
 .tags.hot span { border-color: rgba(226, 86, 12, .45) }
 .btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 22px; background: var(--fg); color: var(--bg); font: 500 11px/1 var(--mono); letter-spacing: .18em; text-transform: uppercase; transition: background .2s }
@@ -81,17 +81,17 @@ button { font: inherit }
 .ico svg, .ct svg, .pj-top svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round }
 .hero-ph { position: relative }
 .hero-ph img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; filter: grayscale(1) contrast(1.05); -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent) }
-.hero-ph figcaption { position: absolute; right: 0; bottom: -24px; color: var(--dim); font-size: 9px }
+.hero-ph figcaption { position: absolute; right: 0; bottom: -24px; color: var(--dim); font-size: 11px }
 .down { position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%); color: var(--dim); font-size: 14px }
 
 /* about */
 .about { display: grid; grid-template-columns: 7fr 5fr; gap: clamp(32px, 5vw, 80px); align-items: start; padding-bottom: clamp(48px, 6vw, 72px); margin-bottom: clamp(48px, 6vw, 72px); border-bottom: 1px solid var(--line) }
 .ph img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover }
 .bio { display: grid; gap: 24px; font-size: 15px; line-height: 1.75 }
-.bio .k { display: block; color: var(--acc); margin-bottom: 6px; font-size: 10px }
+.bio .k { display: block; color: var(--acc); margin-bottom: 6px; font-size: 11px }
 .cols3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 4vw, 56px) }
 .edu { display: grid; gap: 4px; padding: 14px 0; border-top: 1px solid var(--line) }
-.edu .mono { color: var(--acc); font-size: 10px }
+.edu .mono { color: var(--acc); font-size: 11px }
 .edu strong { font-weight: 700 }
 .edu span:last-child { color: var(--mute); font-size: 14px }
 
@@ -119,7 +119,7 @@ button { font: inherit }
 .pj-img { display: block; overflow: hidden; border: 1px solid var(--line); margin-bottom: 8px }
 .pj-img img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; transition: transform .7s cubic-bezier(.2, .7, .2, 1) }
 .pj-c:hover .pj-img img { transform: scale(1.03) }
-.pj-top { display: flex; justify-content: space-between; align-items: center; color: var(--dim); font-size: 10px }
+.pj-top { display: flex; justify-content: space-between; align-items: center; color: var(--dim); font-size: 11px }
 .pj-top a { color: var(--dim); transition: color .2s, transform .2s }
 .pj-top a:hover { color: var(--acc); transform: translate(2px, -2px) }
 .pj-c h3 { font: 800 clamp(20px, 2vw, 26px)/1.2 var(--display) }
@@ -138,7 +138,7 @@ button { font: inherit }
 .job strong { display: block; font-weight: 700 }
 .job span { color: var(--mute); font-size: 13px }
 .job p { color: var(--mute); font-size: 13px; margin-top: 6px }
-.job .tag { flex: none; padding: 4px 7px; border: 1px solid var(--line); font-size: 9px; color: var(--dim) }
+.job .tag { flex: none; padding: 4px 7px; border: 1px solid var(--line); font-size: 11px; color: var(--dim) }
 .side { display: grid; gap: 40px; align-content: start }
 
 /* life grid */
@@ -151,7 +151,7 @@ button { font: inherit }
 .tile:hover img { transform: scale(1.04) }
 .tile .cap { position: absolute; left: 0; right: 0; bottom: 0; display: grid; gap: 4px; padding: 40px 18px 16px; color: #fff; background: linear-gradient(transparent, rgba(0, 0, 0, .7)) }
 .tile .cap strong { font: 800 18px/1.1 var(--display) }
-.tile .cap .mono { font-size: 9px; opacity: .85 }
+.tile .cap .mono { font-size: 11px; opacity: .85 }
 
 /* writing */
 .book { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(32px, 6vw, 96px); align-items: center }
@@ -170,7 +170,7 @@ button { font: inherit }
 .ct:last-child { border-bottom: 1px solid var(--line) }
 .ct-i { color: var(--mute) }
 .ct strong { display: block; font-weight: 700; font-size: 15px }
-.ct .mono { font-size: 10px; color: var(--dim); text-transform: none; letter-spacing: .06em }
+.ct .mono { font-size: 11px; color: var(--dim); text-transform: none; letter-spacing: .05em }
 .ct-o { color: var(--dim); transition: color .2s, transform .2s }
 .ct:hover .ct-o { color: var(--acc); transform: translate(2px, -2px) }
 .foot { position: relative; z-index: 1; border-top: 1px solid var(--line); padding: 28px 0 40px }
@@ -212,7 +212,7 @@ button { font: inherit }
 .dk-media img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform 1.2s cubic-bezier(.16, 1, .3, 1) }
 .dk-card.is-front:hover .dk-media img { transform: scale(1.04) }
 .dk-body { display: flex; flex-direction: column; gap: 10px; padding: 18px 20px 20px; flex: 1; min-height: 0 }
-.dk-meta { color: var(--dim); font-size: 10px }
+.dk-meta { color: var(--dim); font-size: 11px }
 .dk-body h3 { font: 800 clamp(19px, 1.7vw, 23px)/1.2 var(--display); text-wrap: balance }
 .dk-body p { color: var(--mute); font-size: 14px; line-height: 1.55 }
 .dk-body .tags { flex-wrap: nowrap; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent) }

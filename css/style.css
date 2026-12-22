@@ -45,7 +45,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 #loader .lh { position: absolute; top: 0; bottom: 0; width: 50.5%; background: var(--fg) }
 #loader .l { left: 0 } #loader .r { right: 0 }
 #loader .ld-n { position: absolute; right: var(--gut); bottom: 18px; font-family: var(--display); font-size: clamp(80px, 16vw, 220px); line-height: .8; letter-spacing: 0; color: #050505 }
-#loader .ld-cap { position: absolute; left: var(--gut); bottom: 28px; color: #6b6a66 }
+#loader .ld-cap { position: absolute; left: var(--gut); bottom: 28px; color: var(--dim) }
 .ld-agents { position: absolute; inset: 0 }
 .ag { position: absolute; left: 0; top: 0 }
 .ag .mq { position: absolute; left: 0; top: 0; width: 0; height: 0; border: 1px solid var(--c); background: color-mix(in srgb, var(--c) 10%, transparent) }
@@ -60,7 +60,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .btn.solid { background: var(--fg); color: #000; border-color: var(--fg) }
 .btn.solid:hover { background: var(--acc); border-color: var(--acc); color: #000 }
 .chips { display: flex; flex-wrap: wrap; gap: 8px }
-.chips span { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; padding: 7px 11px; border: 1px solid var(--line); color: var(--mute) }
+.chips span { font-family: var(--mono); font-size: 11px; letter-spacing: .05em; padding: 7px 11px; border: 1px solid var(--line); color: var(--mute) }
 .chips.hot span { border-color: rgba(255, 94, 0, .45); color: var(--fg) }
 
 /* hero */
@@ -71,9 +71,9 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .hero-video { position: absolute; inset: 0; z-index: 0; background: #111 }
 .hero-video video { width: 100%; height: 100%; object-fit: cover }
 .hero-shade { position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(180deg, rgba(5,5,5,.55) 0%, rgba(5,5,5,0) 18%, rgba(5,5,5,0) 40%, rgba(5,5,5,.55) 66%, rgba(5,5,5,.88) 86%, #050505 100%) }
-.hero-video .snd { position: absolute; right: var(--gut); top: 116px; padding: 8px 12px; background: rgba(5, 5, 5, .6); border: 1px solid rgba(255, 255, 255, .3); backdrop-filter: blur(8px); font-size: 10px; z-index: 3 }
+.hero-video .snd { position: absolute; right: var(--gut); top: 116px; padding: 8px 12px; background: rgba(5, 5, 5, .6); border: 1px solid rgba(255, 255, 255, .3); backdrop-filter: blur(8px); font-size: 11px; z-index: 3 }
 .hero-video .snd[aria-pressed="true"] { border-color: var(--acc); color: var(--acc) }
-.hero-video .rec { position: absolute; left: var(--gut); top: 116px; display: flex; align-items: center; gap: 8px; font-size: 10px; padding: 8px 12px; background: rgba(5, 5, 5, .55) }
+.hero-video .rec { position: absolute; left: var(--gut); top: 116px; display: flex; align-items: center; gap: 8px; font-size: 11px; padding: 8px 12px; background: rgba(5, 5, 5, .55) }
 .hero-video .rec i { width: 7px; height: 7px; border-radius: 50%; background: #ff3b30 }
 .hero-name { position: relative; z-index: 2; font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: clamp(52px, 11.2vw, 210px); line-height: .84; letter-spacing: -.01em; display: flex; flex-wrap: wrap; gap: 0 .18em }
 .hero-name .ln:nth-child(2) { color: transparent; -webkit-text-stroke: 1.5px var(--fg) }
@@ -98,6 +98,7 @@ html.hero-clean .hero-shade, html.hero-clean #heroVideo .rec, html.hero-clean #h
 .scene { position: relative; padding: clamp(96px, 14vw, 180px) 0; overflow: hidden }
 .ghost { position: absolute; right: -2vw; top: 40px; font-family: var(--display); font-size: 30vw; line-height: .8; color: rgba(255, 255, 255, .025); pointer-events: none; z-index: 0; white-space: nowrap }
 .ghost.light { color: rgba(255, 94, 0, .05) }
+.ghost::before { content: attr(data-t) }
 .s-head { display: grid; gap: 14px; margin-bottom: 56px }
 .s-head .mono { color: var(--dim) }
 .s-head .mono b { color: var(--acc); font-weight: 500 }
@@ -182,7 +183,7 @@ html.hero-clean .hero-shade, html.hero-clean #heroVideo .rec, html.hero-clean #h
 .the-end { font-family: var(--display); text-transform: uppercase; font-size: clamp(90px, 20vw, 320px); line-height: .85; margin-bottom: 80px }
 .the-end .o { color: transparent; -webkit-text-stroke: 1.5px var(--fg) }
 .credits dl { display: grid; gap: 18px; margin-bottom: 120px }
-.credits dt { font-family: var(--mono); font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: var(--dim) }
+.credits dt { font-family: var(--mono); font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--dim) }
 .credits dd { font-size: 18px }
 .copy { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding-top: 24px; border-top: 1px solid var(--line) }
 
@@ -197,7 +198,7 @@ html.hero-clean .hero-shade, html.hero-clean #heroVideo .rec, html.hero-clean #h
 .reel { display: grid; gap: 14px; align-content: start }
 .reel-v { position: relative; aspect-ratio: 9 / 16; overflow: hidden; border: 1px solid var(--line); background: #0d0d0d }
 .reel-v video { width: 100%; height: 100%; object-fit: cover }
-.reel-v .snd, .media .rec { position: absolute; padding: 8px 12px; background: rgba(5, 5, 5, .6); border: 1px solid rgba(255, 255, 255, .3); font-size: 10px }
+.reel-v .snd, .media .rec { position: absolute; padding: 8px 12px; background: rgba(5, 5, 5, .6); border: 1px solid rgba(255, 255, 255, .3); font-size: 11px }
 .reel-v .snd { right: 12px; bottom: 12px }
 .reel-v .snd[aria-pressed="true"] { border-color: var(--acc); color: var(--acc) }
 .reel h3 { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: clamp(30px, 3vw, 44px); line-height: .95 }
@@ -270,7 +271,7 @@ html.hero-clean .hero-shade, html.hero-clean #heroVideo .rec, html.hero-clean #h
   .pj-grid.odd > .pj:first-child .pj-media { aspect-ratio: 16 / 10 }
   .sk { min-height: 0 }
   .hud { padding-left: 14px }
-  .hud .logo { font-size: 10px; letter-spacing: .12em }
+  .hud .logo { font-size: 11px; letter-spacing: .12em }
 }
 @media (prefers-reduced-motion: reduce) { .grain, .trk { animation: none } }
 
@@ -287,7 +288,7 @@ html.hero-clean .hero-shade, html.hero-clean #heroVideo .rec, html.hero-clean #h
 .dk-media img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform 1.2s cubic-bezier(.16, 1, .3, 1) }
 .dk-card.is-front:hover .dk-media img { transform: scale(1.04) }
 .dk-body { display: flex; flex-direction: column; gap: 10px; padding: 18px 20px 20px; flex: 1; min-height: 0 }
-.dk-meta { color: var(--dim); font-size: 10px }
+.dk-meta { color: var(--dim); font-size: 11px }
 .dk-body h3 { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: clamp(24px, 2.1vw, 32px); line-height: .98; text-wrap: balance }
 .dk-body p { color: var(--mute); font-size: 14px; line-height: 1.5 }
 .dk-body .chips { flex-wrap: nowrap; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent) }

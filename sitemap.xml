@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  <url><loc>https://manjunathchandrashekar.com/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>1.0</priority>
+  <url><loc>https://manjunathchandrashekar.com/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>1.0</priority>
     <image:image><image:loc>https://manjunathchandrashekar.com/assets/img/og.jpg</image:loc><image:title>Manjunath Chandrashekar, marketing manager in London</image:title></image:image>
     <image:image><image:loc>https://manjunathchandrashekar.com/assets/img/me.jpg</image:loc><image:title>Manjunath (Raghav) Chandrashekar</image:title></image:image>
+    <image:image><image:loc>https://manjunathchandrashekar.com/assets/img/work-pbi-pipeline.webp</image:loc><image:title>Lead pipeline reporting in Power BI</image:title></image:image>
+    <image:image><image:loc>https://manjunathchandrashekar.com/assets/img/work-pbi-search.webp</image:loc><image:title>Search and AI visibility tracking</image:title></image:image>
+    <image:image><image:loc>https://manjunathchandrashekar.com/assets/img/work-pbi-sponsors.webp</image:loc><image:title>UK sponsor register analysis</image:title></image:image>
     <image:image><image:loc>https://manjunathchandrashekar.com/assets/img/work-annaizu-ai.webp</image:loc><image:title>Cited by Google&#x27;s AI Overview</image:title></image:image>
     <image:image><image:loc>https://manjunathchandrashekar.com/assets/img/work-annaizu-links.webp</image:loc><image:title>2.6x more referring domains</image:title></image:image>
     <image:image><image:loc>https://manjunathchandrashekar.com/assets/img/work-annaizu-blog.webp</image:loc><image:title>500+ articles written</image:title></image:image>
@@ -13,12 +16,12 @@
     <image:image><image:loc>https://manjunathchandrashekar.com/assets/img/work-veggigo-figma.webp</image:loc><image:title>VeggiGo website design in Figma</image:title></image:image>
     <image:image><image:loc>https://manjunathchandrashekar.com/assets/img/work-fitness.webp</image:loc><image:title>Baba Yaga Fitness</image:title></image:image>
   </url>
-  <url><loc>https://manjunathchandrashekar.com/paper/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://manjunathchandrashekar.com/cv/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://manjunathchandrashekar.com/video/keep-the-licence/</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.5</priority>
+  <url><loc>https://manjunathchandrashekar.com/paper/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://manjunathchandrashekar.com/cv/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://manjunathchandrashekar.com/video/keep-the-licence/</loc><lastmod>2026-12-22</lastmod><changefreq>yearly</changefreq><priority>0.5</priority>
     <video:video><video:thumbnail_loc>https://manjunathchandrashekar.com/assets/img/reel-annaizu-poster.webp</video:thumbnail_loc><video:title>Keep the Licence (Annaizu reel)</video:title><video:description>A video game style reel that turns a surprise Home Office audit into a mission the HR team wins.</video:description><video:content_loc>https://manjunathchandrashekar.com/assets/video/reel-annaizu.mp4</video:content_loc><video:duration>22</video:duration><video:publication_date>2026-11-24T12:00:00+00:00</video:publication_date></video:video>
   </url>
-  <url><loc>https://manjunathchandrashekar.com/video/86d/</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.5</priority>
+  <url><loc>https://manjunathchandrashekar.com/video/86d/</loc><lastmod>2026-12-22</lastmod><changefreq>yearly</changefreq><priority>0.5</priority>
     <video:video><video:thumbnail_loc>https://manjunathchandrashekar.com/assets/img/reel-veggigo-poster.webp</video:thumbnail_loc><video:title>86&#x27;d (VeggiGo reel)</video:title><video:description>A kitchen ticket story for a friend&#x27;s fresh produce supplier launching across central London.</video:description><video:content_loc>https://manjunathchandrashekar.com/assets/video/reel-veggigo.mp4</video:content_loc><video:duration>21</video:duration><video:publication_date>2026-11-24T12:00:00+00:00</video:publication_date></video:video>
   </url>
 </urlset>
